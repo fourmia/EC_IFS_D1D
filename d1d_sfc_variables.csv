@@ -1,0 +1,79 @@
+﻿shortName,paramId,name_en,name_cn,unit,typeOfLevel,level,stepType,stepRange_note,in_analysis,in_fc_0h,in_fc_1h,in_fc_3h,in_fc_6h
+100u,228246,100 metre U wind component,100米东西风,m/s,surface,0,instant,分析场+所有预报步,True,True,True,True,True
+100v,228247,100 metre V wind component,100米南北风,m/s,surface,0,instant,分析场+所有预报步,True,True,True,True,True
+10fg3,228028,10 metre wind gust in the last 3 hours,过去3小时10米阵风,m/s,surface,0,max (0-step),3h步（0-144h）,False,False,False,True,False
+10fg6,123,10 metre wind gust in the last 6 hours,过去6小时10米阵风,m/s,surface,0,max (0-step),6h步（150-360h）,False,False,False,False,True
+10u,165,10 metre U wind component,10米东西风,m/s,surface,0,instant,分析场+所有预报步,True,True,True,True,True
+10v,166,10 metre V wind component,10米南北风,m/s,surface,0,instant,分析场+所有预报步,True,True,True,True,True
+2d,168,2 metre dewpoint temperature,2米露点温度,K,surface,0,instant,分析场+所有预报步,True,True,True,True,True
+2t,167,2 metre temperature,2米温度,K,surface,0,instant,分析场+所有预报步,True,True,True,True,True
+al,174,Albedo,反照率,0-1,surface,0,instant,仅分析场,True,False,False,False,False
+alnid,18,Near IR albedo for diffuse radiation,近红外散射反照率,0-1,surface,0,instant,仅分析场,True,False,False,False,False
+alnip,17,Near IR albedo for direct radiation,近红外直接反照率,0-1,surface,0,instant,仅分析场,True,False,False,False,False
+aluvd,16,UV visible albedo for diffuse radiation,紫外可见光漫射反照率,0-1,surface,0,instant,仅分析场,True,False,False,False,False
+aluvp,15,UV visible albedo for direct radiation,紫外可见光直接反照率,0-1,surface,0,instant,仅分析场,True,False,False,False,False
+capes,228044,Convective available potential energy shear,对流有效位能切变,m²/s²,surface,0,instant,所有预报步（0-360h）,False,True,True,True,True
+cbh,228023,Cloud base height,云底高度,m,surface,0,instant,所有预报步（0-360h）,False,True,True,True,True
+cdir,228022,Clear-sky direct solar radiation at surface,晴空太阳直接辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+ci,31,Sea ice area fraction,海冰覆盖率,0-1,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+cp,143,Convective precipitation,对流性降水,m,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+deg0l,228024,0 degrees C isothermal level (atm),零度层高度,m,surface,0,instant,所有预报步（0-360h）,False,True,True,True,True
+dsrp,47,Direct solar radiation,太阳直接辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+fal,243,Forecast albedo,预报反照率,0-1,surface,0,instant,所有预报步（0-360h）,False,True,True,True,True
+fdir,228021,Total sky direct solar radiation at surface,全天空太阳直接辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+fzra,228216,Accumulated freezing rain,冻雨累积量,m,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+hcc,188,High cloud cover,高云量,0-1,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+istl1,35,Ice temperature layer 1,冰层温度1（0-7cm）,K,depthBelowLandLayer,0,instant,所有预报步（0-360h）,True,True,True,True,True
+istl2,36,Ice temperature layer 2,冰层温度2（7-28cm）,K,depthBelowLandLayer,7,instant,所有预报步（0-360h）,True,True,True,True,True
+istl3,37,Ice temperature layer 3,冰层温度3（28-100cm）,K,depthBelowLandLayer,28,instant,所有预报步（0-360h）,True,True,True,True,True
+istl4,38,Ice temperature layer 4,冰层温度4（100cm+）,K,depthBelowLandLayer,100,instant,所有预报步（0-360h）,True,True,True,True,True
+kx,260121,K index,K指数,,surface,0,instant,所有预报步（0-360h）,False,True,True,True,True
+lcc,186,Low cloud cover,低云量,0-1,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+litota3,228057,Averaged total lightning flash density in the last 3 hours,3小时平均闪电密度,/km²/min,entireAtmosphere,0,avg (3h),3h步（0-144h）,False,False,False,True,False
+litota6,228058,Averaged total lightning flash density in the last 6 hours,6小时平均闪电密度,/km²/min,entireAtmosphere,0,avg (6h),6h步（150-360h）,False,False,False,False,True
+litoti,228050,Instantaneous total lightning flash density,瞬时闪电密度,/km²/min,entireAtmosphere,0,instant,0h预报+每3h步（0-144h）,False,True,False,True,False
+lsp,142,Large-scale precipitation,大尺度降水,m,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+mcc,187,Medium cloud cover,中云量,0-1,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+mn2t3,228027,Minimum temperature at 2 metres in the last 3 hours,过去3小时最低2米温度,K,surface,0,min (3h),3h步（0-144h）,False,False,False,True,False
+mn2t6,122,Minimum temperature at 2 metres in the last 6 hours,过去6小时最低2米温度,K,surface,0,min (6h),6h步（150-360h）,False,False,False,False,True
+mntpr3,228223,Minimum total precipitation rate in the last 3 hours,过去3小时最小降水率,kg/m²/s,surface,0,min (3h),3h步（0-144h）,False,False,False,True,False
+msl,151,Mean sea level pressure,平均海平面气压,Pa,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+mucape,228235,Most-unstable CAPE,最不稳定CAPE,J/kg,mostUnstableParcel,0,instant,所有预报步（0-360h）,False,True,True,True,True
+mucin,228236,Most-unstable CIN,最不稳定CIN,J/kg,mostUnstableParcel,0,instant,所有预报步（0-360h）,False,True,True,True,True
+mx2t3,228026,Maximum temperature at 2 metres in the last 3 hours,过去3小时最高2米温度,K,surface,0,max (3h),3h步（0-144h）,False,False,False,True,False
+mx2t6,121,Maximum temperature at 2 metres in the last 6 hours,过去6小时最高2米温度,K,surface,0,max (6h),6h步（150-360h）,False,False,False,False,True
+mxtpr3,228222,Maximum total precipitation rate in the last 3 hours,过去3小时最大降水率,kg/m²/s,surface,0,max (3h),3h步（0-144h）,False,False,False,True,False
+ptype,260015,Precipitation type,降水相态,0-8代码,surface,0,instant,0h预报+每3h步（0-144h）,False,True,False,True,False
+rsn,33,Snow density,雪密度,kg/m³,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+sd,141,Snow depth,雪深,m,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+sf,144,Snowfall,降雪量（累积）,m,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+skt,235,Skin temperature,表面温度,K,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+slt,43,Soil type,土壤类型,代码,surface,0,instant (static),仅分析场,True,False,False,False,False
+sp,134,Surface pressure,地面气压,Pa,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+ssr,176,Surface net solar radiation,地面净短波辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+ssrc,210,"Surface net solar radiation, clear sky",晴空地面净短波辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+ssrd,169,Surface solar radiation downwards,地面向下太阳辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+sst,34,Sea surface temperature,海面温度,K,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+stl1,139,Soil temperature level 1,土壤温度1（0-7cm）,K,depthBelowLandLayer,0,instant,所有预报步（0-360h）,True,True,True,True,True
+stl2,170,Soil temperature level 2,土壤温度2（7-28cm）,K,depthBelowLandLayer,7,instant,所有预报步（0-360h）,True,True,True,True,True
+stl3,183,Soil temperature level 3,土壤温度3（28-100cm）,K,depthBelowLandLayer,28,instant,所有预报步（0-360h）,True,True,True,True,True
+stl4,236,Soil temperature level 4,土壤温度4（100-289cm）,K,depthBelowLandLayer,100,instant,所有预报步（0-360h）,True,True,True,True,True
+str,177,Surface net thermal radiation,地面净长波辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+strc,211,"Surface net thermal radiation, clear sky",晴空地面净长波辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+strd,175,Surface thermal radiation downwards,地面向下大气逆辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+swvl1,39,Volumetric soil water layer 1,土壤湿度1（0-7cm）,m³/m³,depthBelowLandLayer,0,instant,所有预报步（0-360h）,True,True,True,True,True
+swvl2,40,Volumetric soil water layer 2,土壤湿度2（7-28cm）,m³/m³,depthBelowLandLayer,7,instant,所有预报步（0-360h）,True,True,True,True,True
+swvl3,41,Volumetric soil water layer 3,土壤湿度3（28-100cm）,m³/m³,depthBelowLandLayer,28,instant,所有预报步（0-360h）,True,True,True,True,True
+swvl4,42,Volumetric soil water layer 4,土壤湿度4（100-289cm）,m³/m³,depthBelowLandLayer,100,instant,所有预报步（0-360h）,True,True,True,True,True
+tcc,164,Total cloud cover,总云量,0-1,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+tcw,136,Total column water,大气柱水总量,kg/m²,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+tcwv,137,Total column vertically-integrated water vapour,大气柱水汽总量,kg/m²,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+tp,228,Total precipitation,总降水量（累积）,m,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+tsn,238,Temperature of snow layer,雪层温度,K,surface,0,instant,所有预报步（0-360h）,True,True,True,True,True
+tsr,178,Top net solar radiation,大气顶净短波辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+tsrc,208,"Top net solar radiation, clear sky",晴空大气顶净短波辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+ttr,179,Top net thermal radiation,大气顶净长波辐射/OLR（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+ttrc,209,"Top net thermal radiation, clear sky",晴空大气顶净长波辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+uvb,57,Downward UV radiation at the surface,地面向下UV辐射（累积）,J/m²,surface,0,accum,所有预报步（0-360h）,False,True,True,True,True
+vis,3020,Visibility,能见度,m,surface,0,instant,所有预报步（0-360h）,False,True,True,True,True
+z,129,Geopotential,地形位势高度（静态场）,m²/s²,surface,0,instant (static),仅分析场,True,False,False,False,False

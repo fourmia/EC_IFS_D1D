@@ -1,0 +1,141 @@
+﻿shortName,paramId,name_en,name_cn,unit,typeOfLevel,level_hPa,stepType,stepRange_note,in_all_steps
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+t,130,Temperature,温度,K,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+vo,138,Vorticity (relative),相对涡度,s⁻¹,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,10,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,50,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,100,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,150,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,200,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,250,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,300,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,400,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,500,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,600,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,700,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,850,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,925,instant,全时程（0-360h，共85步）,True
+z,129,Geopotential,位势,m²/s²,isobaricInhPa,1000,instant,全时程（0-360h，共85步）,True

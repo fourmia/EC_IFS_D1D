@@ -1,0 +1,52 @@
+﻿shortName,paramId,name_en,name_cn,unit,typeOfLevel,level_note,stepType,stepRange_note,in_step_0h,in_steps_3h_regime,in_steps_6h_regime
+100u,228246,100 metre U wind component,100米纬向风,m/s,heightAboveGround,100m,instant,全时程（0-360h，共85步）,True,True,True
+100v,228247,100 metre V wind component,100米经向风,m/s,heightAboveGround,100m,instant,全时程（0-360h，共85步）,True,True,True
+10fg,260065,Max 10m wind gust (previous period),最大10米阵风,m/s,heightAboveGround,10m,max,0h + 3h步0-90h + 6h步150-360h,True,True,True
+10fg3,260065,Max 10m wind gust (previous period),最大10米阵风,m/s,heightAboveGround,10m,max,"3h步中93-144h（即step=93,96,...,144）",False,True,False
+10u,165,10 metre U wind component,10米纬向风,m/s,heightAboveGround,10m,instant,全时程（0-360h，共85步）,True,True,True
+10v,166,10 metre V wind component,10米经向风,m/s,heightAboveGround,10m,instant,全时程（0-360h，共85步）,True,True,True
+2d,168,2 metre dewpoint temperature,2米露点温度,K,heightAboveGround,2m,instant,全时程（0-360h，共85步）,True,True,True
+2t,167,2 metre temperature,2米气温,K,heightAboveGround,2m,instant,全时程（0-360h，共85步）,True,True,True
+asn,32,Snow albedo,雪反照率,0-1,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+cp,143,Convective precipitation,对流性降水（累积）,m,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+ewss,180,Eastward turbulent surface stress,东向湍流地面应力（累积）,N/m²·s,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+hcc,188,High cloud cover,高云量,0-1,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+lcc,186,Low cloud cover,低云量,0-1,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+lsm,172,Land-sea mask,陆海掩膜（静态）,0-1,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+mcc,187,Medium cloud cover,中云量,0-1,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+mn2t3,228027,Min temp at 2m in last 3 hours,过去3小时最低2米气温,K,heightAboveGround,2m,min,0-144h（step=0 + 每3h步）,True,True,False
+mn2t6,122,Min temp at 2m in last 6 hours,过去6小时最低2米气温,K,heightAboveGround,2m,min,6h步150-360h,False,False,True
+msl,151,Mean sea level pressure,平均海平面气压,Pa,meanSea,-,instant,全时程（0-360h，共85步）,True,True,True
+mucape,228235,Most-unstable CAPE,最不稳定CAPE,J/kg,mostUnstableParcel,-,instant,全时程（0-360h，共85步）,True,True,True
+mx2t3,228026,Max temp at 2m in last 3 hours,过去3小时最高2米气温,K,heightAboveGround,2m,max,0-144h（step=0 + 每3h步）,True,True,False
+mx2t6,121,Max temp at 2m in last 6 hours,过去6小时最高2米气温,K,heightAboveGround,2m,max,6h步150-360h,False,False,True
+nsss,181,Northward turbulent surface stress,北向湍流地面应力（累积）,N/m²·s,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+ptype,260015,Precipitation type,降水相态,code,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+ro,205,Runoff,径流（累积）,m,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+rsn,33,Snow density,雪密度,kg/m³,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+sd,141,Snow depth,雪深,m weq,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+sdor,160,Std dev of orography,次网格地形标准差（静态）,m,surface,-,instant,仅step=0（静态场）,True,False,False
+sf,144,Snowfall,降雪量（累积）,m weq,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+sithick,228029,Sea ice thickness,海冰厚度,m,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+skt,235,Skin temperature,地皮温度,K,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+slor,161,Slope of sub-gridscale orography,次网格地形坡度（静态）,1,surface,-,instant,仅step=0（静态场）,True,False,False
+sot,260360,Soil temperature,土壤温度,K,soilLayer,0-3,instant,全时程（0-360h，共85步）,True,True,True
+sp,134,Surface pressure,地面气压,Pa,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+ssr,176,Surface net solar radiation,地面净短波辐射（累积）,J/m²,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+ssrd,169,Surface solar radiation downwards,地面向下太阳辐射（累积）,J/m²,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+str,177,Surface net thermal radiation,地面净长波辐射（累积）,J/m²,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+strd,175,Surface thermal radiation downwards,地面向下大气逆辐射（累积）,J/m²,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+sve,228033,Eastward significant wave height,有效波高（东向分量）,m,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+svn,228034,Northward significant wave height,有效波高（北向分量）,m,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+tcc,164,Total cloud cover,总云量,0-1,entireAtmosphere,-,instant,全时程（0-360h，共85步）,True,True,True
+tciw,79,Total column ice water,整层冰相水,kg/m²,entireAtmosphere,-,instant,全时程（0-360h，共85步）,True,True,True
+tclw,78,Total column liquid water,整层液态水,kg/m²,entireAtmosphere,-,instant,全时程（0-360h，共85步）,True,True,True
+tcrw,228088,Total column rain water,整层雨水,kg/m²,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+tcw,136,Total column water,大气柱水总量,kg/m²,entireAtmosphere,-,instant,全时程（0-360h，共85步）,True,True,True
+tcwv,137,Total column water vapour,整层水汽,kg/m²,entireAtmosphere,-,instant,全时程（0-360h，共85步）,True,True,True
+tp,228,Total precipitation,总降水量（累积）,m,surface,-,accum,全时程（0-360h，共85步）,True,True,True
+tprate,260048,Total precipitation rate,瞬时降水率,kg/m²/s,surface,-,instant,全时程（0-360h，共85步）,True,True,True
+ttr,179,Top net thermal radiation,大气顶净长波/OLR（累积）,J/m²,nominalTop,-,accum,全时程（0-360h，共85步）,True,True,True
+vsw,260199,Volumetric soil moisture,土壤体积含水量,m³/m³,soilLayer,0-3,instant,全时程（0-360h，共85步）,True,True,True
+z,129,Geopotential (orography),地形位势高度（静态场）,m²/s²,surface,-,instant,仅step=0（静态场）,True,False,False
+zos,263090,Sea surface height above geoid,海面高度（相对大地水准面）,m,surface,-,instant,全时程（0-360h，共85步）,True,True,True

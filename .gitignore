@@ -1,0 +1,10 @@
+# macOS metadata
+._*
+.DS_Store
+
+# Data files (large binary/compressed)
+EC_D1D/
+EC_IFS_0P01/
+
+# Executed notebook (redundant, source is enough)
+*_executed.ipynb

@@ -1,0 +1,172 @@
+﻿shortName,paramId,name_en,name_cn,unit,typeOfLevel,level_hPa,stepType,in_analysis,in_forecast
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,10,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,100,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,1000,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,150,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,20,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,200,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,250,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,300,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,400,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,50,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,500,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,600,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,70,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,700,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,800,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,850,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,900,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,925,instant,True,True
+d,155,Divergence,散度,s⁻¹,isobaricInhPa,950,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,10,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,100,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,1000,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,150,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,20,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,200,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,250,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,300,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,400,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,50,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,500,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,600,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,70,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,700,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,800,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,850,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,900,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,925,instant,True,True
+gh,156,Geopotential height,位势高度,gpm,isobaricInhPa,950,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,10,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,100,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,1000,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,150,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,20,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,200,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,250,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,300,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,400,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,50,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,500,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,600,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,70,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,700,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,800,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,850,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,900,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,925,instant,True,True
+pv,60,Potential vorticity,位势涡度,K·m²/(kg·s),isobaricInhPa,950,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,10,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,100,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,1000,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,150,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,20,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,200,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,250,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,300,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,400,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,50,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,500,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,600,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,70,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,700,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,800,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,850,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,900,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,925,instant,True,True
+q,133,Specific humidity,比湿,kg/kg,isobaricInhPa,950,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,10,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,100,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,1000,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,150,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,20,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,200,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,250,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,300,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,400,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,50,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,500,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,600,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,70,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,700,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,800,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,850,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,900,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,925,instant,True,True
+r,157,Relative humidity,相对湿度,%,isobaricInhPa,950,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,10,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,100,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,1000,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,150,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,20,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,200,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,250,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,300,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,400,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,50,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,500,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,600,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,70,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,700,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,800,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,850,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,900,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,925,instant,True,True
+t,130,Temperature,温度,K,isobaricInhPa,950,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,10,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,100,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,1000,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,150,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,20,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,200,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,250,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,300,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,400,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,50,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,500,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,600,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,70,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,700,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,800,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,850,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,900,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,925,instant,True,True
+u,131,U component of wind,东西风,m/s,isobaricInhPa,950,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,10,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,100,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,1000,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,150,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,20,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,200,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,250,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,300,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,400,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,50,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,500,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,600,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,70,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,700,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,800,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,850,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,900,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,925,instant,True,True
+v,132,V component of wind,南北风,m/s,isobaricInhPa,950,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,10,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,100,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,1000,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,150,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,20,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,200,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,250,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,300,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,400,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,50,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,500,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,600,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,70,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,700,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,800,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,850,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,900,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,925,instant,True,True
+w,135,Vertical velocity,垂直速度,Pa/s,isobaricInhPa,950,instant,True,True

@@ -1,0 +1,87 @@
+﻿类别,shortName（IFS/D1D）,paramId,中文名,单位,IFS_typeOfLevel,IFS_stepType,IFS_步长覆盖,IFS_预报时效,IFS_时间分辨率,D1D_typeOfLevel,D1D_stepType,D1D_步长覆盖,D1D_预报时效,D1D_时间分辨率,在IFS,在D1D,差异说明
+温度湿度,2d,168,2米露点温度,K,heightAboveGround,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=heightAboveGround D1D=surface
+温度湿度,2t,167,2米气温,K,heightAboveGround,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=heightAboveGround D1D=surface
+温度湿度,mn2t3,228027,过去3小时最低2米气温,K,heightAboveGround,min,step=0 + 3h步(3-144h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,min (3h),3h步(0-144h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,stepType: IFS=min D1D=min (3h)；typeOfLevel: IFS=heightAboveGround D1D=surface
+温度湿度,mn2t6,122,过去6小时最低2米气温,K,heightAboveGround,min,6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,min (6h),6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,stepType: IFS=min D1D=min (6h)；typeOfLevel: IFS=heightAboveGround D1D=surface
+温度湿度,mx2t3,228026,过去3小时最高2米气温,K,heightAboveGround,max,step=0 + 3h步(3-144h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,max (3h),3h步(0-144h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,stepType: IFS=max D1D=max (3h)；typeOfLevel: IFS=heightAboveGround D1D=surface
+温度湿度,mx2t6,121,过去6小时最高2米气温,K,heightAboveGround,max,6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,max (6h),6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,stepType: IFS=max D1D=max (6h)；typeOfLevel: IFS=heightAboveGround D1D=surface
+温度湿度,skt,235,地皮温度,K,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+风场,100u,228246,100米纬向风,m/s,heightAboveGround,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=heightAboveGround D1D=surface
+风场,100v,228247,100米经向风,m/s,heightAboveGround,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=heightAboveGround D1D=surface
+风场,10fg/10fg3（IFS）↔ 10fg3/10fg6（D1D）,260065（IFS）/ 228028+123（D1D）,最大10米阵风,m/s,"heightAboveGround, 10m",max,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h,3h(0-144h) / 6h(150-360h),surface,max (0-step),3h步(0-144h),0-360h,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,paramId不同；窗口长度相同（3h/6h）；物理量相同
+风场,10u,165,10米纬向风,m/s,heightAboveGround,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=heightAboveGround D1D=surface
+风场,10v,166,10米经向风,m/s,heightAboveGround,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=heightAboveGround D1D=surface
+气压,msl,151,平均海平面气压,Pa,meanSea,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=meanSea D1D=surface
+气压,sp,134,地面气压,Pa,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+云量,cbh,228023,云底高度,m,—,—,—,—,—,surface,instant,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+云量,hcc,188,高云量,0-1,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+云量,lcc,186,低云量,0-1,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+云量,mcc,187,中云量,0-1,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+云量,tcc,164,总云量,0-1,entireAtmosphere,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=entireAtmosphere D1D=surface
+降水,cp,143,对流性降水（累积）,m,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+降水,fzra,228216,冻雨累积量,m,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+降水,lsp,142,大尺度降水,m,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+降水,mntpr3,228223,过去3小时最小降水率,kg/m²/s,—,—,—,—,—,surface,min (3h),3h步(0-144h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+降水,mxtpr3,228222,过去3小时最大降水率,kg/m²/s,—,—,—,—,—,surface,max (3h),3h步(0-144h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+降水,ptype,260015,降水相态,code,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,3h步(0-144h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,单位: IFS=code D1D=0-8代码
+降水,sf,144,降雪量（累积）,m weq,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,单位: IFS=m weq D1D=m
+降水,tp,228,总降水量（累积）,m,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+降水,tprate,260048,瞬时降水率,kg/m²/s,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+辐射,cdir,228022,晴空太阳直接辐射（累积）,J/m²,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+辐射,dsrp,47,太阳直接辐射（累积）,J/m²,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+辐射,fdir,228021,全天空太阳直接辐射（累积）,J/m²,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+辐射,ssr,176,地面净短波辐射（累积）,J/m²,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+辐射,ssrc,210,晴空地面净短波辐射（累积）,J/m²,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+辐射,ssrd,169,地面向下太阳辐射（累积）,J/m²,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+辐射,str,177,地面净长波辐射（累积）,J/m²,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+辐射,strc,211,晴空地面净长波辐射（累积）,J/m²,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+辐射,strd,175,地面向下大气逆辐射（累积）,J/m²,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+辐射,tsr,178,大气顶净短波辐射（累积）,J/m²,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+辐射,tsrc,208,晴空大气顶净短波辐射（累积）,J/m²,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+辐射,ttr,179,大气顶净长波/OLR（累积）,J/m²,nominalTop,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=nominalTop D1D=surface
+辐射,ttrc,209,晴空大气顶净长波辐射（累积）,J/m²,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+辐射,uvb,57,地面向下UV辐射（累积）,J/m²,—,—,—,—,—,surface,accum,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+对流,capes,228044,对流有效位能切变,m²/s²,—,—,—,—,—,surface,instant,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+对流,kx,260121,K指数,,—,—,—,—,—,surface,instant,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+对流,mucape,228235,最不稳定CAPE,J/kg,mostUnstableParcel,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),mostUnstableParcel,instant,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+对流,mucin,228236,最不稳定CIN,J/kg,—,—,—,—,—,mostUnstableParcel,instant,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+整层水汽云水,tciw,79,整层冰相水,kg/m²,entireAtmosphere,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+整层水汽云水,tclw,78,整层液态水,kg/m²,entireAtmosphere,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+整层水汽云水,tcrw,228088,整层雨水,kg/m²,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+整层水汽云水,tcw,136,大气柱水总量,kg/m²,entireAtmosphere,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=entireAtmosphere D1D=surface
+整层水汽云水,tcwv,137,整层水汽,kg/m²,entireAtmosphere,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,typeOfLevel: IFS=entireAtmosphere D1D=surface
+陆面积雪,asn,32,雪反照率,0-1,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+陆面积雪,ro,205,径流（累积）,m,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+陆面积雪,rsn,33,雪密度,kg/m³,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,—
+陆面积雪,sd,141,雪深,m weq,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,单位: IFS=m weq D1D=m
+陆面积雪,tsn,238,雪层温度,K,—,—,—,—,—,surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+土壤,istl1,35,冰层温度1（0-7cm）,K,—,—,—,—,—,depthBelowLandLayer,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+土壤,istl2,36,冰层温度2（7-28cm）,K,—,—,—,—,—,depthBelowLandLayer,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+土壤,istl3,37,冰层温度3（28-100cm）,K,—,—,—,—,—,depthBelowLandLayer,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+土壤,istl4,38,冰层温度4（100cm+）,K,—,—,—,—,—,depthBelowLandLayer,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+土壤,slt,43,土壤类型,代码,—,—,—,—,—,surface,instant (static),分析场,0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+土壤,sot（IFS）↔ stl1-4（D1D）,260360（IFS）/ 139/170/183/236（D1D）,土壤温度（4层）,K,soilLayer，编号0-3,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h,3h(0-144h) / 6h(150-360h),depthBelowLandLayer（0-7/7-28/28-100/100-289 cm）,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,shortName不同；层次编号方式不同；物理量相同
+土壤,vsw（IFS）↔ swvl1-4（D1D）,260199（IFS）/ 39-42（D1D）,土壤体积含水量（4层）,m³/m³,soilLayer，编号0-3,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h,3h(0-144h) / 6h(150-360h),depthBelowLandLayer（0-7/7-28/28-100/100-289 cm）,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,shortName不同；层次编号方式不同；物理量相同
+地表反照率,al,174,反照率,0-1,—,—,—,—,—,surface,instant,分析场,0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+地表反照率,alnid,18,近红外散射反照率,0-1,—,—,—,—,—,surface,instant,分析场,0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+地表反照率,alnip,17,近红外直接反照率,0-1,—,—,—,—,—,surface,instant,分析场,0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+地表反照率,aluvd,16,紫外可见光漫射反照率,0-1,—,—,—,—,—,surface,instant,分析场,0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+地表反照率,aluvp,15,紫外可见光直接反照率,0-1,—,—,—,—,—,surface,instant,分析场,0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+地表反照率,fal,243,预报反照率,0-1,—,—,—,—,—,surface,instant,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+海洋/静态场,ci,31,海冰覆盖率,0-1,—,—,—,—,—,surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+海洋/静态场,lsm,172,陆海掩膜（静态）,0-1,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+海洋/静态场,sithick,228029,海冰厚度,m,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+海洋/静态场,sst,34,海面温度,K,—,—,—,—,—,surface,instant,分析场 + 1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+海洋/静态场,zos,263090,海面高度（相对大地水准面）,m,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+地面通量,ewss,180,东向湍流地面应力（累积）,N/m²·s,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+地面通量,nsss,181,北向湍流地面应力（累积）,N/m²·s,surface,accum,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+海浪,sve,228033,有效波高（东向分量）,m,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+海浪,svn,228034,有效波高（北向分量）,m,surface,instant,step=0 + 3h步(3-144h) + 6h步(150-360h),0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+地形/静态,sdor,160,次网格地形标准差（静态）,m,surface,instant,step=0,0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+地形/静态,slor,161,次网格地形坡度（静态）,1,surface,instant,step=0,0-360h（85步）,3h(0-144h) / 6h(150-360h),—,—,—,—,—,✓,✗,IFS独有
+地形/静态,z,129,地形位势高度（静态场）,m²/s²,surface,instant,step=0,0-360h（85步）,3h(0-144h) / 6h(150-360h),surface,instant (static),分析场,0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✓,✓,stepType: IFS=instant D1D=instant (static)
+能见度/诊断,deg0l,228024,零度层高度,m,—,—,—,—,—,surface,instant,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+能见度/诊断,vis,3020,能见度,m,—,—,—,—,—,surface,instant,1h步(1-90h) + 3h步(0-144h) + 6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+闪电,litota3,228057,3小时平均闪电密度,/km²/min,—,—,—,—,—,entireAtmosphere,avg (3h),3h步(0-144h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+闪电,litota6,228058,6小时平均闪电密度,/km²/min,—,—,—,—,—,entireAtmosphere,avg (6h),6h步(150-360h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
+闪电,litoti,228050,瞬时闪电密度,/km²/min,—,—,—,—,—,entireAtmosphere,instant,3h步(0-144h),0-360h（145步）,1h(0-90h) / 3h(90-144h) / 6h(150-360h),✗,✓,D1D独有
